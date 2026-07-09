@@ -1,0 +1,29 @@
+[project]
+name = "slx-engine"
+version = "0.1.0"
+description = "SLX spatial imputation engine — simulate accuracy or predict real missing values"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.12.0",
+    "geopandas>=1.1.0",
+    "libpysal>=4.9.0",
+    "pandas>=2.0.0",
+    "numpy<2.5",
+    "statsmodels>=0.14.0",
+    "matplotlib>=3.7.0",
+    "swm-explorer",
+]
+
+[project.scripts]
+slx = "slx_engine.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/slx_engine"]
+
+[tool.uv.sources]
+swm-explorer = { path = "../swm-explorer", editable = true }
