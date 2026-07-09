@@ -1,6 +1,7 @@
 [project]
 name = "slx-engine"
 version = "0.1.0"
+license="MIT"
 description = "SLX spatial imputation engine — simulate accuracy or predict real missing values"
 readme = "README.md"
 requires-python = ">=3.12"
